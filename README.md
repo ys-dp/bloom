@@ -21,14 +21,43 @@ Nous l'avons développée à l'EFREI Paris dans le cadre du challenge DATA CITY.
 
 <table>
   <tr>
-    <td align="center"><img src="assets/captures/01-ouverture.png" width="170" alt="Écran d'ouverture avec Pousse"><br><sub>Ouverture</sub></td>
+    <td align="center"><img src="assets/captures/01-ouverture.png" width="170" alt="Écran d'ouverture avec Bloom"><br><sub>Ouverture</sub></td>
     <td align="center"><img src="assets/captures/02-carte.png" width="170" alt="La carte des lieux"><br><sub>La carte</sub></td>
     <td align="center"><img src="assets/captures/03-itineraire-a-pied.png" width="170" alt="Itinéraire à pied"><br><sub>Itinéraire à pied</sub></td>
   </tr>
   <tr>
     <td align="center"><img src="assets/captures/04-exercices.png" width="170" alt="Les exercices"><br><sub>Exercices</sub></td>
-    <td align="center"><img src="assets/captures/05-detente-guidee.png" width="170" alt="Détente discrète guidée"><br><sub>Détente discrète</sub></td>
-    <td align="center"><img src="assets/captures/06-pousse.png" width="170" alt="Pousse propose une pause"><br><sub>Pousse propose une pause</sub></td>
+    <td align="center"><img src="assets/captures/05-ancrage-video.png" width="170" alt="Ancrage en vidéo"><br><sub>Ancrage en vidéo</sub></td>
+    <td align="center"><img src="assets/captures/06-bloom.png" width="170" alt="Bloom propose une pause"><br><sub>Bloom propose une pause</sub></td>
+  </tr>
+</table>
+
+## Notre campagne
+
+Pour la campagne « JUSTE. », nous avons créé cinq affiches A3 et huit flyers A5. Les QR codes imprimés dessus mènent au site de BLOOM.
+
+<table>
+  <tr>
+    <td align="center"><img src="assets/campagne/affiche-01-20-min.png" width="150" alt="Affiche « JUSTE 20 MIN. »"><br><sub>Affiche A3 · JUSTE 20 MIN.</sub></td>
+    <td align="center"><img src="assets/campagne/affiche-02-une-pause.png" width="150" alt="Affiche « JUSTE UNE PAUSE. »"><br><sub>Affiche A3 · JUSTE UNE PAUSE.</sub></td>
+    <td align="center"><img src="assets/campagne/affiche-03-prendre-l-air.png" width="150" alt="Affiche « JUSTE PRENDRE L'AIR. »"><br><sub>Affiche A3 · JUSTE PRENDRE L'AIR.</sub></td>
+    <td align="center"><img src="assets/campagne/affiche-04-un-marche.png" width="150" alt="Affiche « JUSTE UN MARCHÉ. »"><br><sub>Affiche A3 · JUSTE UN MARCHÉ.</sub></td>
+    <td align="center"><img src="assets/campagne/affiche-05-respirer.png" width="150" alt="Affiche « JUSTE RESPIRER. »"><br><sub>Affiche A3 · JUSTE RESPIRER.</sub></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td align="center"><img src="assets/campagne/flyer-01-creme-bloom.png" width="150" alt="Flyer crème avec Bloom"><br><sub>Flyer A5 · Crème, Bloom</sub></td>
+    <td align="center"><img src="assets/campagne/flyer-02-creme-b.png" width="150" alt="Flyer crème avec le B"><br><sub>Flyer A5 · Crème, B</sub></td>
+    <td align="center"><img src="assets/campagne/flyer-03-vert-bloom.png" width="150" alt="Flyer vert foncé avec Bloom"><br><sub>Flyer A5 · Vert foncé, Bloom</sub></td>
+    <td align="center"><img src="assets/campagne/flyer-04-vert-b.png" width="150" alt="Flyer vert foncé avec le B"><br><sub>Flyer A5 · Vert foncé, B</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/campagne/flyer-05-clair-bloom.png" width="150" alt="Flyer vert clair avec Bloom"><br><sub>Flyer A5 · Vert clair, Bloom</sub></td>
+    <td align="center"><img src="assets/campagne/flyer-06-clair-b.png" width="150" alt="Flyer vert clair avec le B"><br><sub>Flyer A5 · Vert clair, B</sub></td>
+    <td align="center"><img src="assets/campagne/flyer-07-bleu-bloom.png" width="150" alt="Flyer bleu avec Bloom"><br><sub>Flyer A5 · Bleu, Bloom</sub></td>
+    <td align="center"><img src="assets/campagne/flyer-08-bleu-b.png" width="150" alt="Flyer bleu avec le B"><br><sub>Flyer A5 · Bleu, B</sub></td>
   </tr>
 </table>
 
@@ -61,12 +90,12 @@ Quelques documents de notre rendu final :
 
 Groupe 6, EFREI Paris.
 
-- Samuel DE POUKN, chef de projet
-- Maël FEDSI
-- Isalis FUGERAY
-- Adam BOUDRAA
-- Berekia TOKPLEN
-- Clément MAYER
+- Samuel DE POUKN, chef de projet et développement
+- Maël FEDSI, développement
+- Isalis FUGERAY, marketing
+- Adam BOUDRAA, cybersécurité
+- Berekia TOKPLEN, cybersécurité
+- Clément MAYER, cybersécurité
 
 ## Code source
 
